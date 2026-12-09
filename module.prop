@@ -1,0 +1,6 @@
+id=samsung_sysapp_allowlist
+name=Samsung SysApp Allowlist (auto)
+version=v1.0
+versionCode=1
+author=dragon100826gg
+description=Auto-generates One UI allowed-system-preload sysconfig entries for every APK that other enabled Magisk modules put under system/app or system/priv-app. Extra list: /data/adb/samsung_allowlist_extra.txt
